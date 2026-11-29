@@ -57,11 +57,7 @@ src/components/Contact.tsx
 
 ## Deployment
 
-### Vercel (recommended — free)
-
-1. Push this project to a GitHub repo
-2. Go to [vercel.com](https://vercel.com) → New Project → Import your repo
-3. Click Deploy — done. Your portfolio will be live in ~60 seconds.
+Link: https://adhithyaasportfolio.vercel.app/
 
 ### Netlify
 
