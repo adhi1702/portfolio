@@ -19,8 +19,7 @@ export default function Contact() {
 
   const socials = [
     { label: 'GitHub', icon: Github, href: 'https://github.com/adhi1702' },
-    { label: 'LinkedIn', icon: Linkedin, href: 'https://linkedin.com' },
-    { label: 'Twitter', icon: Twitter, href: 'https://twitter.com' },
+    { label: 'LinkedIn', icon: Linkedin, href: 'https://www.linkedin.com/in/adhithyaa-s/' }
   ];
 
   return (
@@ -51,7 +50,7 @@ export default function Contact() {
 
             {/* Direct email */}
             <a
-              href="mailto:adhithyaasabareeswaran@gmail.com"
+              href="mailto:adhithyaasabareeswaran2005@gmail.com"
               className="flex items-center gap-3 group w-fit"
             >
               <div className="w-10 h-10 rounded-full border border-border flex items-center justify-center group-hover:border-accent transition-colors">
@@ -60,7 +59,7 @@ export default function Contact() {
               <div>
                 <div className="font-mono text-xs text-text-muted uppercase tracking-widest mb-0.5">Email</div>
                 <div className="font-sans text-text-primary group-hover:text-accent transition-colors flex items-center gap-1">
-                  adhithyaasabareeswaran@gmail.com
+                  adhithyaasabareeswaran2005@gmail.com
                   <ArrowUpRight size={14} className="opacity-0 group-hover:opacity-100 transition-opacity" />
                 </div>
               </div>
