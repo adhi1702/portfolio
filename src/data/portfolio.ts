@@ -18,20 +18,20 @@ export const projects = [
   },
   {
     id: '02',
-    title: 'Hand Tracking & Gesture Recognition',
-    subtitle: 'Touchless UI with real-time computer vision',
+    title: 'Endgame — Chess Review Platform',
+    subtitle: 'Engine-backed game analysis with move classifications',
     description:
-      'Real-time hand landmark tracking and gesture recognition system for touchless user interfaces. Uses MediaPipe and custom gesture classifiers to enable mouse-free interaction via webcam.',
-    tags: ['MediaPipe', 'OpenCV', 'Python', 'TensorFlow', 'Computer Vision'],
+      'A local chess game review platform built with React, FastAPI, and PostgreSQL. Imports PGN games, runs Stockfish analysis jobs, and labels every move from Best to Blunder, with heuristic labels for Brilliant, Great, Book and Miss moves. Includes Google sign-in, game history, move navigation, and Chess.com sync.',
+    tags: ['React', 'FastAPI', 'PostgreSQL', 'Stockfish', 'Celery', 'Redis'],
     metrics: [
-      { label: 'Gestures', value: '10+' },
-      { label: 'Inference', value: 'Real-time' },
-      { label: 'Input', value: 'Webcam only' },
+      { label: 'Engine', value: 'Stockfish' },
+      { label: 'Analysis', value: 'Move classification' },
+      { label: 'Stack', value: 'Full stack' },
     ],
-    accent: '#7B61FF',
-    year: '2023',
+    accent: '#00D1FF',
+    year: '2026',
     link: '#',
-    github: 'https://github.com/adhi1702/Hand-Tracking-and-Gesture-Recognition-for-Touchless-UI',
+    github: 'https://github.com/adhi1702/Endgame---A-Chess-Review-Application-using-Stockfish-19',
   },
   {
     id: '03',
@@ -51,21 +51,21 @@ export const projects = [
     github: 'https://github.com/adhi1702/AI-Document-Intelligence-Agent-RAG-based-',
   },
   {
-  id: '04',
-  title: 'Criminal Suspects Face Generation',
-  subtitle: 'Fine-tuned Stable Diffusion for suspect profiling',
-  description:
-    'This project leverages a fine-tuned Stable Diffusion model to generate facial images based on textual descriptions. It is specifically trained to create detailed suspect profiles, making it useful for criminal investigations and visualization of suspect descriptions.',
-  tags: ['Stable Diffusion', 'PyTorch', 'Transformers', 'Diffusers', 'Python', 'Text-to-Image'],
-  metrics: [
-    { label: 'Architecture', value: 'Stable Diffusion' },
-    { label: 'Features', value: 'Text-to-Image Generation' },
-    { label: 'Domain', value: 'Computer Vision' },
-  ],
-  accent: '#FFB800',
-  year: '2025',
-  link: '#',
-  github: 'https://github.com/adhi1702/Synthetic-Criminal-Suspect-Face-Generation',
+    id: '04',
+    title: 'Criminal Suspects Face Generation',
+    subtitle: 'Fine-tuned Stable Diffusion for suspect profiling',
+    description:
+      'This project leverages a fine-tuned Stable Diffusion model to generate facial images based on textual descriptions. It is specifically trained to create detailed suspect profiles, making it useful for criminal investigations and visualization of suspect descriptions.',
+    tags: ['Stable Diffusion', 'PyTorch', 'Transformers', 'Diffusers', 'Python', 'Text-to-Image'],
+    metrics: [
+      { label: 'Architecture', value: 'Stable Diffusion' },
+      { label: 'Features', value: 'Text-to-Image Generation' },
+      { label: 'Domain', value: 'Computer Vision' },
+    ],
+    accent: '#FFB800',
+    year: '2025',
+    link: '#',
+    github: 'https://github.com/adhi1702/Synthetic-Criminal-Suspect-Face-Generation',
   },
 ];
 
@@ -120,28 +120,38 @@ export const marqueeItems = [
 
 export const about = {
   intro:
-    'I build AI systems that span medical imaging, NLP, and multimodal intelligence — turning research ideas into working models. Currently focused on VLMs, RAG pipelines, and real-world health AI.',
-  bio: "I am Adhithyaa Sabareeswaran, a Machine Learning Engineer and Data Scientist passionate about applying deep learning to problems that matter — from detecting diabetic foot ulcers with vision-language models to identifying depression patterns in speech. I love building end-to-end AI systems.",
+    'I build AI-powered products end to end: FastAPI and SQL back ends, LLM agents that query data in plain English, and Angular interfaces that show model outputs clearly. Also interested in medical imaging, VLMs, and RAG pipelines.',
+  bio: "I am Adhithyaa Sabareeswaran, a Trainee Developer at Straive and a B.Tech CSE (AI & ML) graduate from SRMIST. I build the full path of AI products, from Python FastAPI services and SQL databases to LangGraph agents and Angular dashboards. Earlier, as a Machine Learning Intern at VCodez, I built and tested deep learning models with TensorFlow and PyTorch, and I have applied deep learning to problems like detecting diabetic foot ulcers with vision-language models.",
   location: 'Tamil Nadu, India',
   available: true,
   experience: [
     {
-      role: 'Python AI Develooper',
+      role: 'Trainee Developer',
       company: 'Straive',
-      period: '2026 – Present',
-      description: 'Building AI systems for various clients with Python and AWS Services.',
+      period: 'Sep 2026 – Present',
+      description:
+        'Building the full stack of AI-powered products: Python FastAPI services and SQL databases, LangGraph agents that answer plain-English questions from data, and Angular components, services and dashboards connected to those APIs.',
     },
     {
-      role: 'Software Intern',
-      company: 'Cloudwave INC',
-      period: '2026',
-      description: 'Worked on building and deploying software solutions to production with AWS Services.',
+      role: 'Python AI Developer Intern',
+      company: 'Straive',
+      period: 'Apr 2026 – Sep 2026',
+      description:
+        'Built Angular components and services connected to backend APIs, and an admin dashboard with reusable statistic cards for Total, Active and Disabled Users, plus a user management table showing roles and employee details.',
     },
     {
       role: 'Machine Learning Intern',
       company: 'VCodez',
-      period: '2025',
-      description: 'Worked on building and deploying machine learning models to production.',
+      period: 'Jan 2025 – Apr 2025',
+      description:
+        'Designed, fine-tuned and tested deep learning models with TensorFlow and PyTorch, handled data preprocessing and feature engineering, and debugged model deployment issues to integrate with production pipelines.',
+    },
+  ],
+  education: [
+    {
+      degree: 'B.Tech, Computer Science Engineering (AI & ML)',
+      institution: 'SRM Institute of Science and Technology (SRMIST)',
+      period: 'Sep 2022 – May 2026',
     },
   ],
 };

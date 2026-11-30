@@ -21,7 +21,7 @@ export default function Skills() {
   const techLogos = [
     'PyTorch', 'TensorFlow', 'Python', 'Kubernetes',
     'AWS', 'MySQL','RAG', 'OpenCV',
-    'Docker', 'FastAPI', 'Jupyter', 'NextJS'
+    'Docker', 'FastAPI', 'Jupyter', 'NextJS', 'Angular', 'SQL'
   ];
 
   return (
