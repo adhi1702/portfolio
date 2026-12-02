@@ -8,7 +8,7 @@ A bold, dark-themed ML engineer portfolio built with **Next.js 14**, **Tailwind 
 - Project cards with per-project accent colors and GitHub links
 - Scroll-triggered skill progress bars
 - Experience timeline in About section
-- Contact form with loading/sent states
+- Contact form that delivers messages by email through Resend
 - Custom cursor with lag ring effect
 - Scroll progress bar
 - Side navigation dock (desktop)
@@ -38,6 +38,18 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 npm run build
 npm start
 ```
+
+### Configure contact form email
+
+The contact form sends messages through [Resend](https://resend.com/). Copy `.env.example` to `.env.local`, replace the placeholders with your values, and add the same server-side variables in your deployment settings. Next.js does not load `.env.example` automatically.
+
+```env
+RESEND_API_KEY=re_...
+CONTACT_FROM_EMAIL=Portfolio Contact <contact@your-verified-domain.com>
+CONTACT_TO_EMAIL=your-email@example.com
+```
+
+For testing with Resend's `onboarding@resend.dev` sender, `CONTACT_TO_EMAIL` must be the email address associated with your Resend account. To send to another address, verify a domain with Resend and use a `CONTACT_FROM_EMAIL` address on that domain. The API key must never be prefixed with `NEXT_PUBLIC_` or exposed in browser code. `.env.example` contains a template.
 
 ## Customization
 

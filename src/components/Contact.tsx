@@ -5,16 +5,28 @@ import { Mail, Github, Linkedin, Twitter, ArrowUpRight, Send } from 'lucide-reac
 
 export default function Contact() {
   const [form, setForm] = useState({ name: '', email: '', message: '' });
-  const [status, setStatus] = useState<'idle' | 'sending' | 'sent'>('idle');
+  const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setStatus('sending');
-    // Simulate send — replace with your API call
-    await new Promise((r) => setTimeout(r, 1200));
-    setStatus('sent');
-    setForm({ name: '', email: '', message: '' });
-    setTimeout(() => setStatus('idle'), 4000);
+    try {
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(form),
+      });
+
+      if (!response.ok) {
+        throw new Error('Contact form submission failed');
+      }
+
+      setStatus('sent');
+      setForm({ name: '', email: '', message: '' });
+      setTimeout(() => setStatus('idle'), 4000);
+    } catch {
+      setStatus('error');
+    }
   };
 
   const socials = [
@@ -131,7 +143,7 @@ export default function Contact() {
 
             <button
               type="submit"
-              disabled={status !== 'idle'}
+              disabled={status === 'sending' || status === 'sent'}
               className="flex items-center justify-center gap-2 px-6 py-3 bg-accent text-bg font-mono text-sm font-bold uppercase tracking-widest rounded hover:bg-accent-dim transition-colors disabled:opacity-60"
             >
               {status === 'idle' && (
@@ -147,7 +159,15 @@ export default function Contact() {
                 </>
               )}
               {status === 'sent' && '✓ Message Sent!'}
+              {status === 'error' && 'Try Again'}
             </button>
+            <p aria-live="polite" className="font-mono text-xs text-text-muted">
+              {status === 'error' && (
+                <span className="text-red-400">
+                  Could not send your message. Please try again or email me directly.
+                </span>
+              )}
+            </p>
           </form>
         </div>
       </div>
