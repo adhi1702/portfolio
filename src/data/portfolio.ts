@@ -30,7 +30,7 @@ export const projects = [
     ],
     accent: '#00D1FF',
     year: '2026',
-    link: '#',
+    link: 'https://chess-review-endgame.vercel.app/',
     github: 'https://github.com/adhi1702/Endgame---A-Chess-Review-Application-using-Stockfish-19',
   },
   {
